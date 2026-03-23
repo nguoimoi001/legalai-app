@@ -1,0 +1,40 @@
+fastapi==0.109.0
+uvicorn[standard]==0.27.0
+sqlalchemy==2.0.25
+psycopg2-binary==2.9.9
+python-jose[cryptography]==3.3.0
+passlib[bcrypt]==1.7.4
+python-multipart==0.0.6
+pydantic==2.5.3
+pydantic-settings==2.1.0
+python-dotenv==1.0.0
+
+# ============================================
+# AI/ML Dependencies for Modular RAG Pipeline
+# ============================================
+
+# Model 1: Embedding (đã có trong Data/requirements.txt)
+# sentence-transformers==2.2.2
+
+# Embedding + Reranker (Stage 2 & 5)
+sentence-transformers>=2.2.2
+psutil>=5.9.0
+
+# LLM Client (Stage 3 & 7: Ollama/Groq)
+requests>=2.31.0
+
+# RAG Pipeline (Stage 2 & 4: FAISS + BM25)
+langchain>=0.1.0
+langchain-community>=0.0.13
+faiss-cpu>=1.7.4
+rank-bm25>=0.2.2
+
+# Document processing
+PyPDF2>=3.0.0
+python-docx>=1.1.0
+bcrypt>=4.1.0
+
+# Report generation (PDF/Excel export)
+reportlab>=4.0.0  # PDF generation
+openpyxl>=3.1.0   # Excel generation
+Pillow>=10.0.0    # Image processing for PDF

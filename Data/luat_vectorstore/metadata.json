@@ -1,0 +1,33 @@
+{
+  "total_chunks": 766,
+  "sources": [
+    {
+      "file": "Luat-91-2025-QH15-PDPD.txt",
+      "lines": 395,
+      "chars": 53095,
+      "chunks": 168,
+      "quality": 0.3043
+    },
+    {
+      "file": "Văn-bản-hợp-nhất-125-VBHN-VPQH.txt",
+      "lines": 1352,
+      "chars": 190408,
+      "chunks": 598,
+      "quality": 0.3086
+    }
+  ],
+  "skipped_files": [
+    "45_2019_QH14_333670.txt",
+    "hop-dong-lao-dong-2026.txt"
+  ],
+  "created_at": "2026-03-06 19:19:59",
+  "config": {
+    "embedding_model": "intfloat/multilingual-e5-small",
+    "chunk_size": 500,
+    "chunk_overlap": 100
+  },
+  "indexes": {
+    "faiss": true,
+    "bm25": true
+  }
+}

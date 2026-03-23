@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+ENV/
+env/
+
+# Backend
+backend/__pycache__/
+backend/.env
+backend/uploads/*
+!backend/uploads/.gitkeep
+backend/legal_vectorstore/*
+!backend/legal_vectorstore/.gitkeep
+backend/*.txt
+backend/*.pdf
+backend/*.xlsx
+backend/*.json
+!backend/requirements.txt
+
+# Flutter/Dart
+frontend/.dart_tool/
+frontend/.flutter-plugins
+frontend/.flutter-plugins-dependencies
+frontend/.packages
+frontend/.pub-cache/
+frontend/.pub/
+frontend/build/
+frontend/.idea/
+
+# IDE
+.vscode/
+.idea/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
